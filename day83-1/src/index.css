@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+}
+
+.nav{
+width: 100%;
+height: 10vh;
+background-color: aqua;
+padding: 20px;
+
+}
+
+.sec{
+  width: 100%;
+  height: 90vh;
+  background-color: grey;
+  padding: 20px;
+
+}
+.foot{
+  height: 10vh;
+  width:100%;
+  background-color: blueviolet;
+  position: absolute;
+  bottom: 0;
+  padding: 20px;
+}
+
+h1{
+  color: white;
+}
+
+button{
+  padding: 10px 20px;
+  font-size: 12px;
+  background-color: rgb(227, 135, 135);
+  border: none;
+  border-radius: 20px;
+  transition: 0.2s all;
+  cursor:pointer;
+  user-select: none;
+}
+
+button:active{
+  scale:0.95
+}

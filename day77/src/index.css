@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+}
+button{
+  background-color: crimson;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  color: white;
+  margin: 10px;
+  transition: 0.4s all;
+}
+button:active{
+  scale: 0.95;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+}
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card{
+  width: 550px;
+  height: 730px;
+  padding: 12px;
+  margin: 12px;
+  display: flex;
+  border-radius: 10px;
+  flex-direction: column;
+  /* padding: 20px 4px; */
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+}
+.image{
+  height: 186px;
+  width: 186px;
+
+}
+img{
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  border: none;
+  object-fit: cover;
+  object-position: center;
+}
+h1{
+  font-size: 30px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+h2{
+  font-size: 25px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(219, 219, 219);
+  font-weight: 400;
+}
+h3{
+  font-size: 20px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:rgb(134, 134, 134);
+  font-weight: 300;
+}
+.details{
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-evenly; */
+  gap: 3px;
+
+}
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+
+
+.home{
+  height: 100vh;
+  widows: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home>button{
+  padding: 10px 12px;
+  border: none;
+  background-color: crimson;
+  color: white;
+}
+
+button:active{
+  scale: 0.95;
+}

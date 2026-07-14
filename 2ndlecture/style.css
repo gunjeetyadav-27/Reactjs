@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+}
+
+
+#container{height: 100px;
+  width: 100px;
+  background-color: rgb(255, 0, 0);
+  color: rgb(255, 255, 255);}
+
+
+
+  #chotu{
+    height: 50px;
+    width: 50px;
+    background-color: greenyellow;
+    overflow: hidden;
+  }
+
+  h1{
+    font-size: 20px;
+  }

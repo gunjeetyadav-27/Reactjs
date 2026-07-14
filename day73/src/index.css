@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width:100%; 
+}
+
+button{
+  padding: 10px 20px;
+  font-size: 18px;
+  color: white;
+  background-color: aquamarine;
+  border-radius: 12px;
+}
+
+.wash{
+  height: 200px;
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wash>h1{
+  font-size: 25px;
+}
+
+.Male{
+  background-color: blue;
+
+}
+
+.Female{
+  background-color: pink;
+}
+
+.Other{
+  background: linear-gradient(violet ,indigo,blue,green,yellow,orange,red,violet);
+}
